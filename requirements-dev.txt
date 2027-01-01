@@ -1,0 +1,5 @@
+ufbt==0.2.6
+cryptography==51.0.1
+pycryptodome==4.8.1
+unicorn==2.1.4
+pyelftools==0.33

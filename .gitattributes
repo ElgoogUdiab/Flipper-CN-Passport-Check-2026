@@ -1,0 +1,6 @@
+* text=auto
+data/incident.csv text eol=lf
+data/*.der binary
+data/*.crl binary
+app/snapshot.h text eol=lf
+tests/public_dsc.pem text eol=lf

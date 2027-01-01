@@ -1,0 +1,36 @@
+# Local tools, build products and editor state
+/.ufbt/
+/.venv/
+/.work/
+/.build-env/
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+/app/.clang-format
+/app/dist/
+*.fap
+*.elf
+*.o
+*.log
+
+# Keep private scans, raw chip data and key material off GitHub.
+*.[sS][oO][dD]
+*.[nN][fF][cC]
+*.bin
+*.dump
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.key
+*.p12
+*.pfx
+*.pem
+*.der
+*.crl
+*.env
+.env.*
+!/tests/public_dsc.pem
+!/data/csca.der
+!/data/CHN.crl
